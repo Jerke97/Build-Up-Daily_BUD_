@@ -1,0 +1,131 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Cadastro - BUD</title>
+    <link rel="stylesheet" href="style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;600;700&display=swap" rel="stylesheet">
+</head>
+
+<body>
+
+    <div class="container"> <header>
+            <h1>Cadastro - Build Up Daily (BUD)</h1>
+            <a href="index.html">Voltar</a>
+        </header>
+    
+        <main>
+            <form id="cadastroForm">
+    
+                <div class="etapa" id="etapa1">
+                    <h2>Informações Pessoais</h2>
+                    <input type="text" id="nome" placeholder="Nome" required><br><br>
+                    <input type="number" id="idade" placeholder="Idade" required><br><br>
+                    <select id="sexo" required>
+                        <option value="">Selecione o sexo</option>
+                        <option value="Masculino">Masculino</option>
+                        <option value="Feminino">Feminino</option>
+                        <option value="Outro">Prefiro não me identificar</option>
+                    </select><br><br>
+                    <button type="button" onclick="proximaEtapa(2)">Próximo</button>
+                </div>
+    
+                <div class="etapa" id="etapa2" style="display: none;">
+                    <h2>Informações Fisiológicas</h2>
+                    <input type="number" id="altura" placeholder="Altura (cm)" required><br><br>
+                    <input type="number" id="peso" placeholder="Peso (kg)" required><br><br>
+
+                    <p>Que peso você deseja alcançar?</p>
+                    <input type="number" id="pesoObjetivo" placeholder="Peso desejado (kg)" required><br><br>
+
+                    <p>Você ganha peso com facilidade?</p>
+                    <div class="radio-group">
+                        <label class="radio-label">
+                            <input type="radio" name="ganhaPeso" value="sim" required>
+                            <span>Sim</span>
+                        </label>
+                        <label class="radio-label">
+                            <input type="radio" name="ganhaPeso" value="nao" required>
+                            <span>Não</span>
+                        </label>
+                    </div>
+
+                    <p>Você perde peso com facilidade?</p>
+                    <div class="radio-group">
+                        <label class="radio-label">
+                            <input type="radio" name="perdePeso" value="sim" required>
+                            <span>Sim</span>
+                        </label>
+                        <label class="radio-label">
+                            <input type="radio" name="perdePeso" value="nao" required>
+                            <span>Não</span>
+                        </label>
+                    </div>
+
+                    <p>Seus músculos crescem facilmente?</p>
+                    <div class="radio-group">
+                        <label class="radio-label">
+                            <input type="radio" name="cresceMusculo" value="sim" required>
+                            <span>Sim</span>
+                        </label>
+                        <label class="radio-label">
+                            <input type="radio" name="cresceMusculo" value="nao" required>
+                            <span>Não</span>
+                        </label>
+                    </div>
+
+                    <button type="button" onclick="voltarEtapa(1)">Voltar</button>
+                    <button type="button" onclick="proximaEtapa(3)">Próximo</button>
+                </div>
+                    
+            <div class="etapa" id="etapa3" style="display: none;">
+            <h2>Informações Comportamentais</h2>
+
+                <p>Com que frequência você pratica atividades físicas?</p>
+                <select id="esportes" required>
+                    <option value="">Selecione uma opção</option>
+                    <option value="nao">Não pratico</option>
+                    <option value="1-2">1-2 vezes por semana</option>
+                    <option value="3-4">3-4 vezes por semana</option>
+                    <option value="5+">5 ou mais vezes por semana</option>
+                </select><br><br>
+
+                <p>Você fuma?</p>
+                <select id="fuma" required>
+                    <option value="">Selecione uma opção</option>
+                    <option value="nao">Não fumo</option>
+                    <option value="raramente">Socialmente / Raramente</option>
+                    <option value="pouco">Alguns cigarros por dia</option>
+                    <option value="muito">Muitos cigarros por dia</option>
+                </select><br><br>
+
+                <p>Com que frequência você consome bebidas alcoólicas?</p>
+                <select id="bebe" required>
+                    <option value="">Selecione uma opção</option>
+                    <option value="nao">Não consumo</option>
+                    <option value="raramente">Socialmente / Raramente</option>
+                    <option value="1-2">1-2 vezes por semana</option>
+                    <option value="3+">3 ou mais vezes por semana</option>
+                </select><br><br>
+
+                <p>Em média, quantas horas você dorme por noite?</p>
+                <select id="sono" required>
+                    <option value="">Selecione uma opção</option>
+                    <option value="<5">Menos de 5 horas</option>
+                    <option value="5-6">Entre 5 e 6 horas</option>
+                    <option value="7-8">Entre 7 e 8 horas</option>
+                    <option value=">8">Mais de 8 horas</option>
+                </select><br><br>
+
+                <button type="button" onclick="voltarEtapa(2)">Voltar</button>
+                <button type="submit">Finalizar Cadastro</button>
+            </div>
+    
+            </form>
+        </main>
+    </div> <script src="script.js"></script>
+</body>
+
+</html>

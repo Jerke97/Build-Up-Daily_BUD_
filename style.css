@@ -1,0 +1,561 @@
+/* Fonte 'Poppins' do Google Fonts */
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@400;600;700&display=swap');
+
+/* Paleta de cores centralizada */
+:root {
+    --cor-fundo-primaria: #2c3e50;
+    --cor-fundo-secundaria: #34495e;
+    --cor-destaque: #1abc9c;
+    --cor-destaque-hover: #16a085;
+    --cor-texto: #ecf0f1;
+    --cor-cabecalho: #ffffff;
+    --cor-input: #2c3e50;
+    --cor-aviso: #f39c12;
+}
+
+/* Reset básico e estilo do corpo da página */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Poppins', sans-serif;
+    background-color: var(--cor-fundo-primaria);
+    color: var(--cor-texto);
+    text-align: center;
+    padding: 20px;
+}
+
+/* Container principal para centralizar e estilizar o conteúdo */
+.container {
+    background-color: var(--cor-fundo-secundaria);
+    max-width: 800px;
+    margin: 20px auto;
+    padding: 30px;
+    border-radius: 12px;
+    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.2); /* Sombra suave para profundidade */
+    text-align: left;
+}
+
+/* Estilo do cabeçalho */
+header {
+    margin-bottom: 40px;
+    display: flex; /* Usa flexbox para alinhar itens */
+    justify-content: space-between;
+    align-items: center;
+    flex-wrap: wrap; /* Permite que os itens quebrem linha em telas menores */
+    border-bottom: 1px solid var(--cor-destaque);
+    padding-bottom: 20px;
+}
+
+header h1 {
+    font-size: 2.5em;
+    color: var(--cor-cabecalho);
+    margin: 0;
+}
+
+header a {
+    color: var(--cor-destaque);
+    text-decoration: none;
+    font-size: 1.1em;
+    transition: color 0.3s ease;
+}
+
+header a:hover {
+    color: var(--cor-destaque-hover);
+}
+
+/* Estilos de tipografia gerais */
+h2 {
+    color: var(--cor-cabecalho);
+    margin-bottom: 20px;
+    text-align: center;
+}
+
+p {
+    font-size: 1.1em;
+    line-height: 1.6;
+    text-align: justify;
+    margin-bottom: 20px;
+}
+
+/* Estilo dos botões */
+button {
+    padding: 12px 25px;
+    background-color: var(--cor-destaque);
+    color: white;
+    border: none;
+    border-radius: 8px;
+    cursor: pointer;
+    font-size: 1em;
+    font-weight: 600; /* Deixa a fonte do botão mais forte */
+    transition: background-color 0.3s ease, transform 0.2s ease;
+    margin: 10px 5px 10px 0;
+}
+
+button:hover {
+    background-color: var(--cor-destaque-hover);
+    transform: translateY(-2px); /* Efeito de elevação ao passar o mouse */
+}
+
+/* Logotipo */
+.logo-principal {
+    max-width: 30%;
+    height: auto;
+    margin: 0 auto 20px auto;
+    display: block;
+}
+
+/* Botão de submissão final com cor diferente */
+button[type="submit"] {
+    background-color: #e67e22;
+}
+
+button[type="submit"]:hover {
+    background-color: #d35400;
+}
+
+/* Estilo do formulário */
+form {
+    width: 100%;
+}
+
+.etapa {
+    padding: 20px;
+    border: 1px dashed var(--cor-destaque);
+    border-radius: 8px;
+    margin-top: 20px;
+    background-color: var(--cor-fundo-primaria); /* Fundo um pouco mais escuro para destaque */
+}
+
+/* Estilo dos campos de entrada e seleção */
+input[type="text"],
+input[type="number"],
+select {
+    width: 100%;
+    padding: 12px;
+    margin-bottom: 20px;
+    background-color: var(--cor-input);
+    border: 1px solid var(--cor-destaque);
+    border-radius: 5px;
+    color: var(--cor-texto);
+    font-size: 1em;
+    font-family: 'Poppins', sans-serif;
+}
+
+input::placeholder {
+    color: #bdc3c7;
+}
+
+/* Efeito de foco nos campos */
+input:focus,
+select:focus {
+    outline: none;
+    border-color: var(--cor-destaque-hover);
+    box-shadow: 0 0 8px rgba(26, 188, 156, 0.5);
+}
+
+/* Estilos específicos para a página inicial */
+.botoes-navegacao {
+    margin-top: 30px;
+    border-top: 1px solid var(--cor-fundo-primaria);
+    padding-top: 20px;
+    text-align: center;
+}
+
+/* Estilo para a mensagem de aviso */
+.aviso {
+    font-size: 1em;
+    color: var(--cor-aviso);
+    background-color: rgba(243, 156, 18, 0.1);
+    border: 1px solid var(--cor-aviso);
+    padding: 15px;
+    border-radius: 8px;
+    text-align: justify;
+}
+
+/* === ESTILOS PARA OS BOTÕES DE RÁDIO === */
+
+/* Container que agrupa as opções (Sim/Não) */
+.radio-group {
+    display: flex;
+    gap: 20px;
+    margin-bottom: 20px;
+    justify-content: flex-start;
+}
+
+/* Esconde o botão de rádio padrão do navegador */
+.radio-label input[type="radio"] {
+    display: none;
+}
+
+/* Cria a aparência do botão customizado */
+.radio-label span {
+    display: inline-block;
+    padding: 10px 25px;
+    border: 2px solid var(--cor-destaque);
+    border-radius: 25px;
+    cursor: pointer;
+    transition: background-color 0.3s, color 0.3s;
+    color: var(--cor-destaque);
+    font-weight: 600;
+}
+
+/* Efeito ao passar o mouse */
+.radio-label:hover span {
+    background-color: rgba(26, 188, 156, 0.1);
+}
+
+/* Estilo do botão QUANDO SELECIONADO */
+.radio-label input[type="radio"]:checked + span {
+    background-color: var(--cor-destaque);
+    color: var(--cor-fundo-secundaria);
+    box-shadow: 0 0 10px rgba(26, 188, 156, 0.7);
+}
+
+/* === ESTILOS PARA A PÁGINA DE PROGRESSO === */
+.card-progresso {
+    background-color: var(--cor-fundo-primaria);
+    border-left: 5px solid var(--cor-destaque);
+    border-radius: 0 8px 8px 0;
+    padding: 20px;
+    margin-bottom: 25px;
+}
+
+.card-progresso h3 {
+    color: var(--cor-destaque);
+    margin-top: 0;
+    margin-bottom: 15px;
+}
+
+/* === ESTILOS PARA A PÁGINA DE ARTIGOS === */
+.artigo-card {
+    background-color: var(--cor-fundo-primaria);
+    border-radius: 8px;
+    margin-bottom: 15px;
+    overflow: hidden;
+}
+
+.artigo-titulo {
+    width: 100%;
+    text-align: left;
+    background-color: var(--cor-fundo-secundaria);
+    padding: 18px 20px;
+    font-size: 1.2em;
+    font-weight: 600;
+    color: var(--cor-cabecalho);
+    cursor: pointer;
+    border: none;
+    outline: none;
+    transition: background-color 0.3s ease;
+    position: relative;
+}
+
+/* Adiciona um ícone de '+' que mudará para '-' */
+.artigo-titulo::after {
+    content: '+';
+    font-size: 1.5em;
+    color: var(--cor-destaque);
+    position: absolute;
+    right: 20px;
+    top: 50%;
+    transform: translateY(-50%);
+    transition: transform 0.3s ease;
+}
+
+.artigo-titulo:hover {
+    background-color: var(--cor-fundo-primaria);
+}
+
+/* Estilo do título quando o acordeão está ativo */
+.artigo-titulo.active {
+    background-color: var(--cor-fundo-primaria);
+}
+
+/* Gira o ícone para '-' quando ativo */
+.artigo-titulo.active::after {
+    content: '−';
+    transform: translateY(-50%) rotate(180deg);
+}
+
+.artigo-conteudo {
+    max-height: 0;
+    overflow: hidden;
+    padding: 0 20px;
+    transition: max-height 0.4s ease-out, padding 0.3s ease-out;
+    background-color: var(--cor-fundo-primaria);
+    color: var(--cor-texto);
+}
+
+.artigo-conteudo p, .artigo-conteudo ul {
+    margin-bottom: 15px;
+}
+
+.artigo-conteudo ul {
+    list-style-position: inside;
+    padding-left: 10px;
+}
+
+/* === ESTILOS ADICIONAIS PARA PÁGINA DE ARTIGOS === */
+
+/* Estilo para os títulos das seções (Dicas e Artigos) */
+.secao-titulo {
+    text-align: center;
+    color: var(--cor-destaque);
+    margin-top: 40px;
+    margin-bottom: 10px;
+    border-top: 1px solid var(--cor-fundo-primaria);
+    padding-top: 30px;
+}
+
+/* Container da lista de artigos científicos */
+.lista-artigos {
+    list-style: none; /* Remove marcadores padrão */
+    padding: 0;
+    margin-top: 20px;
+}
+
+.lista-artigos li {
+    background-color: var(--cor-fundo-primaria);
+    padding: 15px;
+    margin-bottom: 10px;
+    border-radius: 8px;
+    border-left: 4px solid var(--cor-destaque);
+    font-size: 1.1em;
+    transition: background-color 0.3s ease;
+}
+
+.lista-artigos li:hover {
+    background-color: var(--cor-fundo-secundaria);
+}
+
+.lista-artigos a {
+    color: var(--cor-cabecalho);
+    text-decoration: none;
+    font-weight: 600;
+}
+
+.lista-artigos a:hover {
+    text-decoration: underline;
+    color: var(--cor-destaque);
+}
+
+/* === ESTILOS PARA A SEÇÃO DE LIKE === */
+.like-section {
+    text-align: center;
+    margin-top: 30px;
+    border-top: 1px solid var(--cor-fundo-secundaria);
+    padding-top: 20px;
+}
+
+.like-section p {
+    text-align: center;
+    font-weight: 600;
+}
+
+.like-button {
+    background-color: #e74c3c;
+    padding: 10px 25px;
+    font-size: 1.1em;
+    margin-bottom: 10px;
+    cursor: pointer;
+    transition: background-color 0.3s ease, transform 0.2s ease;
+}
+
+.like-button:hover {
+    background-color: #c0392b; 
+    transform: translateY(-2px);
+}
+
+.like-button.liked {
+    background-color: #27ae60;
+}
+
+.like-button.liked:hover {
+    background-color: #2ecc71; 
+}
+
+.like-counter {
+    font-size: 0.9em;
+    color: #bdc3c7;
+}
+
+/* Estilos para a seção de Informação do Like */
+.info-icon {
+    display: inline-block;
+    position: relative;
+    cursor: pointer;
+    font-weight: bold;
+    color: var(--cor-destaque);
+    margin-left: 5px;
+}
+
+.info-tooltip {
+    visibility: hidden;
+    opacity: 0;
+    width: 280px;
+    background-color: var(--cor-fundo-primaria);
+    color: var(--cor-texto);
+    text-align: center;
+    border-radius: 6px;
+    padding: 10px;
+    border: 1px solid var(--cor-destaque);
+    
+    /* Posicionamento do balão */
+    position: absolute;
+    z-index: 1;
+    bottom: 150%; 
+    left: 50%;
+    margin-left: -140px;
+    
+    transition: opacity 0.3s;
+}
+
+/* Flecha na base do balão de texto */
+.info-tooltip::after {
+    content: "";
+    position: absolute;
+    top: 100%;
+    left: 50%;
+    margin-left: -5px;
+    border-width: 5px;
+    border-style: solid;
+    border-color: var(--cor-destaque) transparent transparent transparent;
+}
+
+/* Mostra o balão ao passar o mouse sobre o ícone (i) */
+.info-icon:hover .info-tooltip {
+    visibility: visible;
+    opacity: 1;
+}
+
+/* === ESTILOS PARA O GRÁFICO === */
+
+.grafico-container {
+    position: relative;
+    height: 250px;
+    background-color: var(--cor-fundo-secundaria);
+    border-radius: 8px;
+    padding: 10px;
+    padding-top: 70px;
+    overflow-x: auto;
+}
+
+.barra-wrapper {
+    position: absolute;
+    bottom: 0;
+    cursor: pointer;
+    transition: all 0.3s ease;
+}
+
+.barra-peso {
+    background-color: var(--cor-destaque);
+    border-radius: 5px 5px 0 0;
+    transition: background-color 0.3s ease;
+    width: 100%;
+    height: 100%;
+}
+
+.barra-wrapper:hover .barra-peso {
+    background-color: var(--cor-destaque-hover);
+}
+
+/* Estilo para a linha da meta */
+.meta-line {
+    position: absolute;
+    left: 0;
+    width: 100%;
+    border-top: 2px dashed rgba(255, 255, 255, 0.7);
+    z-index: 2;
+    pointer-events: none;
+}
+
+/* Estilo do tooltip que aparece ao passar o mouse sobre as barras */
+.tooltip-progresso {
+    visibility: hidden;
+    opacity: 0;
+    position: absolute;
+    top: -10px;
+    transform: translateY(-100%);
+    left: 50%;
+    margin-left: -60px;
+    background-color: var(--cor-fundo-primaria);
+    color: var(--cor-texto);
+    padding: 8px 12px;
+    border-radius: 6px;
+    font-size: 0.9em;
+    text-align: center;
+    width: 120px;
+    z-index: 10;
+    box-shadow: 0 4px 10px rgba(0,0,0,0.3);
+    transition: opacity 0.3s ease, transform 0.3s ease;
+    pointer-events: none;
+}
+
+/* Aumento do padding-top pra dar espaço ao tooltip */
+.grafico-container {
+    position: relative;
+    display: flex;
+    align-items: flex-end;
+    justify-content: flex-start;
+    height: 250px;
+    background-color: var(--cor-fundo-secundaria);
+    border-radius: 8px;
+    padding: 70px 10px 0 10px; /* alterado: 20px - 70px */
+    overflow-x: auto;
+    gap: 15px;
+    min-width: 100%;
+}
+
+.barra-wrapper {
+    position: relative;
+    cursor: pointer;
+    height: 100%;
+    flex: 0 0 40px;
+    display: flex;
+    align-items: flex-end;
+    justify-content: center;
+}
+
+/* Estilo do Tooltip (escondido por padrão) */
+.tooltip-progresso {
+    visibility: hidden;
+    opacity: 0;
+    position: absolute;
+    top: -10px;
+    transform: translateY(-100%);
+    left: 50%;
+    margin-left: -60px;
+    background-color: var(--cor-fundo-primaria);
+    color: var(--cor-texto);
+    padding: 8px 12px;
+    border-radius: 6px;
+    font-size: 0.9em;
+    text-align: center;
+    width: 120px;
+    z-index: 10;
+    box-shadow: 0 4px 10px rgba(0,0,0,0.3);
+    transition: opacity 0.3s ease, transform 0.3s ease;
+    pointer-events: none;
+}
+
+/* Flecha do tooltip */
+.tooltip-progresso::after {
+    content: '';
+    position: absolute;
+    top: 100%;
+    left: 50%;
+    margin-left: -6px;
+    border-width: 6px;
+    border-style: solid;
+    border-color: var(--cor-fundo-primaria) transparent transparent transparent;
+}
+
+/* Mostra o tooltip quando o mouse passa sobre o wrapper da barra */
+.barra-wrapper:hover .tooltip-progresso {
+    visibility: visible;
+    opacity: 1;
+    transform: translateY(-110%); /* alterado: um pouco mais pra cima */
+}
