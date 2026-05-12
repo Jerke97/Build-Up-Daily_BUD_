@@ -1,7 +1,7 @@
 # Projeto BUD (Build Up Daily)
 
 ## Objetivo do Projeto
-O *Build Up Daily (BUD)* surgiu como de uma antiga necessidade pessoal, uma ferramenta de orientação, acompanhamento e incentivo a uma vida mais saudável. Ele nasce, então, com o propósito de ser um companheiro digital na jornada do usuário que busca se sentir melhor em seu corpo. Acreditando que a tecnologia pode ser uma poderosa aliada na criação de hábitos positivos, o BUD oferece orientação, motivação e um caminho claro para que cada pessoa possa construir, dia após dia, sua melhor versão, dando assim o nome BUD.
+O *Build Up Daily (BUD)* surgiu de uma antiga necessidade pessoal, uma ferramenta de orientação, acompanhamento e incentivo a uma vida mais saudável. Ele nasce, então, com o propósito de ser um companheiro digital na jornada do usuário que busca se sentir melhor em seu corpo. Acreditando que a tecnologia pode ser uma poderosa aliada na criação de hábitos positivos, o BUD oferece orientação, motivação e um caminho claro para que cada pessoa possa construir, dia após dia, sua melhor versão, dando assim o nome BUD.
 
 ### ⚠ Aviso Importante
 Este projeto é uma ferramenta de apoio e motivação. As informações e recomendações aqui presentes são baseadas em dados gerais e *não substituem, em hipótese alguma, o acompanhamento de profissionais da saúde*, como médicos, nutricionistas e educadores físicos. Sempre consulte um especialista antes de iniciar qualquer dieta ou programa de exercícios.
